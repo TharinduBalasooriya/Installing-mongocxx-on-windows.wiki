@@ -83,7 +83,7 @@ target_link_libraries(<YOUR PROJECT NAME HERE> ${LIBMONGOCXX_LIBRARIES})
 target_link_libraries(<YOUR PROJECT NAME HERE> ${LIBBSONCXX_LIBRARIES})
 
 ``` 
-## Run the  test program
+## Step 5 : Run the  test program
 Add following code to main.cpp and ensure that mongo-cxx-driver is properly installed 
 
 ```
